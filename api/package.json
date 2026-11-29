@@ -28,21 +28,21 @@
     "test:e2e": "npm test -- --config ./test/jest-e2e.json"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.1172.0",
-    "@nestjs/common": "^11.2.11",
-    "@nestjs/core": "^11.2.11",
+    "@aws-sdk/client-s3": "^3.1178.0",
+    "@nestjs/common": "^11.2.12",
+    "@nestjs/core": "^11.2.12",
     "@nestjs/jwt": "^11.0.2",
     "@nestjs/passport": "^11.0.5",
-    "@nestjs/platform-express": "^11.2.11",
+    "@nestjs/platform-express": "^11.2.12",
     "@nestjs/swagger": "11.4.8",
     "@prisma/client": "^6.19.3",
     "bcryptjs": "^3.0.3",
     "class-transformer": "^0.5.1",
     "class-validator": "^0.15.1",
-    "nodemailer": "^10.6.0",
+    "nodemailer": "^10.6.1",
     "passport": "^0.7.0",
     "passport-jwt": "^4.0.1",
-    "pdfkit": "^0.20.2",
+    "pdfkit": "^0.21.0",
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.1",
     "sanitize-html": "^2.18.2"
@@ -52,13 +52,13 @@
     "@eslint/js": "^10.0.1",
     "@nestjs/cli": "^11.0.24",
     "@nestjs/schematics": "^11.1.0",
-    "@nestjs/testing": "^11.2.11",
+    "@nestjs/testing": "^11.2.12",
     "@types/bcryptjs": "^3.0.0",
     "@types/express": "^5.0.0",
     "@types/jest": "^30.0.0",
     "@types/multer": "^2.3.0",
-    "@types/node": "^26.6.6",
-    "@types/passport-jwt": "^4.0.1",
+    "@types/node": "^26.6.11",
+    "@types/passport-jwt": "^4.0.2",
     "@types/pdfkit": "^0.17.7",
     "@types/sanitize-html": "^2.16.2",
     "@types/supertest": "^7.2.1",
@@ -76,7 +76,7 @@
     "ts-node": "^10.9.2",
     "tsconfig-paths": "^4.2.0",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.73.0"
+    "typescript-eslint": "^8.74.0"
   },
   "jest": {
     "moduleFileExtensions": [
